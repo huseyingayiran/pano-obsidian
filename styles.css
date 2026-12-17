@@ -1,0 +1,51 @@
+.pano-references .pano-form {
+  display: flex;
+  gap: var(--size-4-2);
+}
+
+.pano-references .pano-form input {
+  flex: 1;
+  min-width: 0;
+}
+
+.pano-references .pano-status {
+  color: var(--text-muted);
+  font-size: var(--font-ui-small);
+  margin-top: var(--size-4-2);
+}
+
+.pano-references .pano-results {
+  max-height: 48vh;
+  overflow-y: auto;
+}
+
+.pano-references .pano-results:not(:empty) {
+  margin-top: var(--size-4-3);
+}
+
+.pano-references button.pano-result {
+  width: 100%;
+  height: auto;
+  padding: var(--size-4-2);
+  gap: var(--size-4-3);
+  justify-content: flex-start;
+  white-space: normal;
+  text-align: start;
+  overflow-wrap: anywhere;
+  background: transparent;
+  box-shadow: none;
+}
+
+.pano-references button.pano-result:hover,
+.pano-references button.pano-result:focus-visible {
+  background: var(--background-modifier-hover);
+}
+
+.pano-references .pano-result img {
+  flex: none;
+  width: 64px;
+  height: 48px;
+  object-fit: cover;
+  border-radius: var(--radius-s);
+  background: var(--background-secondary);
+}

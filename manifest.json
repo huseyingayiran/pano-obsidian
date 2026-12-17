@@ -1,0 +1,10 @@
+{
+  "id": "pano-design-references",
+  "name": "PANO Design References",
+  "version": "1.0.0",
+  "minAppVersion": "1.8.7",
+  "description": "Search for design references or insert a public PANO board into a note with images and source links.",
+  "author": "VASA",
+  "authorUrl": "https://pano.vasa.works",
+  "isDesktopOnly": false
+}
